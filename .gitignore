@@ -1,0 +1,9 @@
+# Secrets / environment
+.env
+.env.*
+
+# macOS
+.DS_Store
+
+# Local Claude Code config
+.claude/
